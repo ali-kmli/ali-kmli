@@ -17,7 +17,7 @@ Today, through **[gg-esport.com](https://gg-esport.com)**, we focus on providing
   <a href="https://gg-esport.com" target="_blank">
     <img src="https://img.shields.io/badge/Website-gg--esport.com-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
   </a>
-  <a href="https://discord.com/users/YOUR_DISCORD_ID" target="_blank">
+  <a href="https://discord.com/users/N0_MERCY_" target="_blank">
     <img src="https://img.shields.io/badge/Discord-YOUR__DISCORD__ID-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
