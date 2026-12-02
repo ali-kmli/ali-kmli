@@ -50,9 +50,17 @@
   <a href="https://gg-esport.com" target="_blank">
     <img src="https://img.shields.io/badge/WEBSITE-GG--ESPORT.COM-2E7D52?style=for-the-badge&logo=google-chrome&logoColor=white" alt="GG Esport Website" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="https://discord.gg/E4uJ5YhsrZ" target="_blank">
-    <img src="https://img.shields.io/badge/DISCORD-JOIN%20GG%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="GG Discord Server" />
+    <img src="https://img.shields.io/badge/DISCORD-GG%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="GG Discord Server" />
+  </a>
+  &nbsp;
+  <a href="https://t.me/ggesport_com" target="_blank">
+    <img src="https://img.shields.io/badge/TELEGRAM-@GGESPORT__COM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="GG Telegram" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/gg_esport_official" target="_blank">
+    <img src="https://img.shields.io/badge/INSTAGRAM-@GG__ESPORT__OFFICIAL-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="GG Instagram" />
   </a>
 </p>
 
