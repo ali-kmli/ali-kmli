@@ -1,24 +1,23 @@
-<!-- Header Banner (Fixed) -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:18422b,100:2E7D52&height=210&section=header&text=NO-MERCY&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=FOUNDER%20OF%20GG%20ESPORT%20COMMUNITY&descAlignY=62&descSize=15" width="100%" />
-</p>
+<br/>
 
-<!-- Logo -->
 <p align="center">
   <a href="https://gg-esport.com" target="_blank">
-    <img src="./gg-esport.png" width="115" alt="GG Esport Community Logo" />
+    <img src="./gg-esport.png" width="130" alt="GG Esport Community Logo" />
   </a>
 </p>
 
-<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38A169&center=true&vCenter=true&width=520&lines=Building+the+Future+of+Gaming+Communities;Tournaments+%E2%80%A2+Esports+%E2%80%A2+Creator+Support;Powered+by+gg-esport.com" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=40&duration=2000&pause=10000&color=FFFFFF&center=true&vCenter=true&width=435&height=60&lines=NO-MERCY" alt="NO-MERCY" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=38A169&center=true&vCenter=true&width=520&lines=Owner+of+GG+Esport+Community;Tournaments+%E2%80%A2+Esports+%E2%80%A2+Creator+Support;Powered+by+gg-esport.com" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🎮 About GG Esport Community
-> Founded in **2021**, **GG Gaming Community** started by hosting competitive tournaments and building professional esports rosters across multiple titles. Today, through **[gg-esport.com](https://gg-esport.com)**, we provide fast online international payment services and dedicated support for **streamers and content creators**—building a solid ecosystem for gamers to level up.
+> Started in **2021**, **GG Gaming Community** began by hosting competitive tournaments and building professional esports rosters across multiple titles. Today, through **[gg-esport.com](https://gg-esport.com)**, we provide fast online international payment services and dedicated support for **streamers and content creators**—building a solid ecosystem for gamers to level up.
 
 <br/>
 
