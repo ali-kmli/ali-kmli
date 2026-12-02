@@ -1,20 +1,21 @@
 <br/>
 
-<p align="center">
-  <a href="https://gg-esport.com" target="_blank">
-    <img src="./gg-esport.png" width="130" alt="GG Esport Community Logo" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="160">
+      <a href="https://gg-esport.com" target="_blank">
+        <img src="./gg-esport.png" width="120" alt="GG Esport Community Logo" />
+      </a>
+    </td>
+    <td align="left">
+      <h1>NO-MERCY</h1>
+      <b>Owner of <a href="https://gg-esport.com">GG Esport Community</a></b><br/><br/>
+      <sub>🏆 Esports & Tournaments &nbsp;•&nbsp; 💳 International Payments &nbsp;•&nbsp; 🎥 Creator Support</sub>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=40&duration=2000&pause=10000&color=FFFFFF&center=true&vCenter=true&width=435&height=60&lines=NO-MERCY" alt="NO-MERCY" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=38A169&center=true&vCenter=true&width=520&lines=Owner+of+GG+Esport+Community;Tournaments+%E2%80%A2+Esports+%E2%80%A2+Creator+Support;Powered+by+gg-esport.com" alt="Typing SVG" />
-</p>
-
----
+<br/>
 
 ### 🎮 About GG Esport Community
 > Started in **2021**, **GG Gaming Community** began by hosting competitive tournaments and building professional esports rosters across multiple titles. Today, through **[gg-esport.com](https://gg-esport.com)**, we provide fast online international payment services and dedicated support for **streamers and content creators**—building a solid ecosystem for gamers to level up.
